@@ -1,7 +1,8 @@
 """DGD-FLOW: local academic MVP; not a regulatory validation service."""
 import argparse, io, json, os, re, sqlite3, math
+from contextlib import contextmanager, closing
 from http.cookies import SimpleCookie
-from auth import Auth
+from auth import Auth, AuthError
 from copilot import chat as copilot_chat
 from rules import CATALOG, VERSION, NOTICE, demo_rules
 from pdf_export import word_bytes as generate_word, generate as generate_pdf
@@ -101,8 +102,14 @@ def clean_name(value):
     return value
 class Repository:
     def __init__(self,path): self.path=path; self.init()
+    @contextmanager
     def connect(self):
-        c=sqlite3.connect(self.path); c.row_factory=sqlite3.Row; c.execute('PRAGMA foreign_keys=ON'); return c
+        # sqlite3's context manager manages transactions, not the connection lifetime.
+        with closing(sqlite3.connect(self.path)) as c:
+            c.row_factory = sqlite3.Row
+            c.execute('PRAGMA foreign_keys=ON')
+            with c:
+                yield c
     def init(self):
         with self.connect() as c:
             c.executescript((BASE/'schema.sql').read_text())
@@ -190,9 +197,11 @@ class Handler(BaseHTTPRequestHandler):
             if self.path in ('/api/login','/api/register'):
                 auth=Auth(self.server.repo);name=str(raw.get('username',''));pw=str(raw.get('password',''))
                 if len(pw)>128:raise ValueError('Contraseña demasiado larga.')
-                if self.path=='/api/register':auth.register(name,pw)
-                token=auth.login(name,pw)
-                if not token:return self.reply(401,{'error':'Usuario o contraseña incorrectos.'})
+                if not name.strip() or not pw:raise ValueError('Introduce tu usuario y contraseña.')
+                if self.path=='/api/register':
+                    if 'confirm_password' in raw and raw['confirm_password']!=pw:raise ValueError('Las contraseñas no coinciden.')
+                    auth.register(name,pw)
+                token=auth.login_checked(name,pw)
                 return self.reply(200,{'ok':True},f'dgd_session={token}; Path=/; HttpOnly; SameSite=Strict; Max-Age=28800')
             user=self.user()
             if not user:return self.reply(401,{'error':'Inicie sesión.'})
@@ -212,6 +221,7 @@ class Handler(BaseHTTPRequestHandler):
             m=re.fullmatch(r'/api/declarations(?:/(\d+))?',self.path)
             if m: return self.reply(200,self.server.repo.save(data,errors,int(m[1]) if m[1] else None,user['id']))
             self.reply(404,{'error':'Ruta no encontrada'})
+        except AuthError as e: self.reply(e.status,{'error':str(e),'code':e.code})
         except (ValueError,KeyError) as e: self.handle_error(e)
 def main():
     parser=argparse.ArgumentParser(); parser.add_argument('--port',type=int,default=8000); parser.add_argument('--db',default=str(BASE/'data.sqlite3')); args=parser.parse_args()

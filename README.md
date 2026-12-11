@@ -1,8 +1,17 @@
-# DGD-FLOW v0.4 — MVP académico con Copilot
+# DGD-FLOW v0.4.1 — MVP académico con Copilot
 
 Administración de Empresas | Campos Archundia Vania Aline, Ximena López Monroy, Martínez Santana Diego Maximiliano.
 
 Aplicación web local para captura, control documental y generación de borradores de declaraciones aéreas y marítimas. No es software certificado, no clasifica mercancías ni autoriza embarques. Usar solo datos ficticios.
+
+## Novedades v0.4.1 — Autenticación
+- Inicio de sesión y registro como vistas independientes; el registro exige confirmar la contraseña y abre la sesión al completarse.
+- Mensajes explícitos: cuenta inexistente, contraseña incorrecta, usuario duplicado y contraseñas diferentes. Iniciar sesión nunca crea cuentas.
+- Mostrar/ocultar contraseña, prevención de envíos dobles e iniciales del usuario activo.
+- Las cuentas y sus declaraciones siguen en `data.sqlite3`, con hash PBKDF2 y aislamiento por propietario. No se requiere migración ni reinstalar dependencias. Cada instalación local tiene su propia base.
+- 37 pruebas automatizadas superadas; prueba Chromium mediante puente HTTP: `tests/browser_auth.py`.
+- La distinción entre cuenta inexistente y contraseña incorrecta es deliberada para el MVP local. En producción se necesitarían mensajes genéricos, limitación de intentos, HTTPS y un flujo de recuperación de cuenta.
+- [Adenda de autenticación](docs/CAMBIOS_V41.md).
 
 ## Instalación en Windows
 1. Detén la versión anterior (`Ctrl+C`). Extrae este ZIP en una carpeta nueva.
@@ -37,7 +46,7 @@ O ejecuta `iniciar.bat`. Abre http://127.0.0.1:8000. Python 3.10+; internet solo
 - Puedes conservar tus cuentas de v0.2 copiando `data.sqlite3` (servidor detenido y copia de seguridad previa) a la carpeta nueva; v0.3 no cambia el esquema de v0.2.
 
 ## Demostración
-- Crea una cuenta local, por ejemplo `diego.demo` con una contraseña ficticia de al menos 8 caracteres. No existe contraseña predeterminada. El registro inicia sesión. Después puedes salir y volver a entrar.
+- Selecciona «Crear cuenta», confirma la contraseña y registra una cuenta local, por ejemplo `diego.demo` con una contraseña ficticia de al menos 8 caracteres. No existe contraseña predeterminada. El registro inicia sesión. Después puedes salir y volver a entrar.
 - Nueva declaración > selecciona «Baterías aéreo» > Cargar caso demo > Validar datos. Los datos son deliberadamente incorrectos. Observa DG-02, BAT-02 y BAT-03. En el caso ficticio cambia aeronave a CAO, grupo a N/A y evidencia de UN 38.3 a yes (solo simulación). Guarda y descarga Word o PDF aéreo. Las advertencias permanecen.
 - Selecciona «Amortiguador marítimo» y carga. Se detectan DG-01 y SHOCK-01; corrige clase del ejemplo a 2.2 y agrega referencia ficticia FICHA-DEMO-01. La advertencia de no exención automática permanece.
 - «Químico marítimo»: se detectan grupo, referencia SDS y masa bruta menor que la neta. En el ejemplo cambia grupo a II, referencia a SDS-DEMO, masa bruta a 5. Guarda y descarga Word o PDF basado en la plantilla. No firmar ni usar en transporte.
@@ -51,7 +60,7 @@ O ejecuta `iniciar.bat`. Abre http://127.0.0.1:8000. Python 3.10+; internet solo
 - `word_export.py` / `templates/multimodal.docx`: relleno de primera página del formulario adjunto, con marcas, descripción, masa bruta, neta y volumen en columnas. No firma ni completa el certificado de arrumazón. Máximo tres líneas y límites de longitud; inspeccionar el documento antes de presentar. Las páginas auxiliares originales fueron omitidas y la firma/datos anteriores eliminados.
 - `air_export.py` / `templates/red_stripe.png`: generador Word aéreo por columnas; `pdf_export.py`: selección de modalidad y conversión local del mismo Word a PDF.
 - `static/`: interfaz HTML/CSS/JS. `schema.sql`: creación de tablas; `Repository.init()` añade columna owner_id y columnas name para bases antiguas.
-- `tests/`: 24 pruebas de unittest, prueba de interfaz opcional. `evidencias/`: capturas reales y registros de prueba.
+- `tests/`: 37 pruebas de unittest, prueba de interfaz opcional. `evidencias/`: capturas reales y registros de prueba.
 - `docs/final/`: documentación base v0.3, complementada por `docs/CAMBIOS_V31.md`, UML, matrices y guion. `docs/CAMBIOS_V3.md` y `docs/CAMBIOS_V2.md` conservan el resumen de evolución.
 
 ## Pruebas

@@ -1,5 +1,8 @@
 import hashlib,hmac,secrets,time,sqlite3,re
 ITER=310000
+class AuthError(ValueError):
+ def __init__(self,code,message,status):
+  super().__init__(message);self.code=code;self.status=status
 class Auth:
  def __init__(self,repo):self.repo=repo
  def register(self,user,password):
@@ -8,13 +11,17 @@ class Auth:
   salt=secrets.token_hex(16); digest=hashlib.pbkdf2_hmac('sha256',password.encode(),bytes.fromhex(salt),ITER).hex()
   try:
    with self.repo.connect() as c: return c.execute('INSERT INTO users(username,salt,digest) VALUES(?,?,?)',(user,salt,digest)).lastrowid
-  except sqlite3.IntegrityError:raise ValueError('Usuario no disponible.')
+  except sqlite3.IntegrityError:raise AuthError('ACCOUNT_EXISTS','Ya existe una cuenta con ese usuario. Inicia sesión o elige otro nombre.',409)
  def login(self,user,password):
+  try:return self.login_checked(user,password)
+  except AuthError:return None
+ def login_checked(self,user,password):
   with self.repo.connect() as c:
    row=c.execute('SELECT * FROM users WHERE username=?',(user.strip().lower(),)).fetchone()
    salt=bytes.fromhex(row['salt']) if row else bytes(16)
    digest=hashlib.pbkdf2_hmac('sha256',password.encode(),salt,ITER).hex()
-   if not row or not hmac.compare_digest(digest,row['digest']):return None
+   if not row:raise AuthError('ACCOUNT_NOT_FOUND','No existe una cuenta con ese usuario. Si es tu primera vez, selecciona Crear cuenta.',401)
+   if not hmac.compare_digest(digest,row['digest']):raise AuthError('WRONG_PASSWORD','Contraseña incorrecta. Verifica tus datos e intenta de nuevo.',401)
    token=secrets.token_urlsafe(32); key=hashlib.sha256(token.encode()).hexdigest()
    c.execute('DELETE FROM sessions WHERE expires<?',(time.time(),));c.execute('INSERT INTO sessions VALUES(?,?,?)',(key,row['id'],time.time()+28800));return token
  def user(self,token):

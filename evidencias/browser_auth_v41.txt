@@ -1,0 +1,22 @@
+127.0.0.1 - - [11/Dec/2026 21:06:17] "GET /api/me HTTP/1.1" 401 -
+127.0.0.1 - - [11/Dec/2026 21:06:17] "POST /api/login HTTP/1.1" 401 -
+127.0.0.1 - - [11/Dec/2026 21:06:18] "POST /api/register HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:06:18] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:06:18] "GET /api/catalog HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:06:18] "GET /api/declarations HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:06:18] "GET /api/demo HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:06:18] "POST /api/declarations HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:06:18] "POST /api/validate HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:06:18] "POST /api/logout HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:06:18] "POST /api/login HTTP/1.1" 401 -
+127.0.0.1 - - [11/Dec/2026 21:06:19] "POST /api/register HTTP/1.1" 409 -
+127.0.0.1 - - [11/Dec/2026 21:06:19] "POST /api/register HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:06:19] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:06:19] "GET /api/catalog HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:06:19] "GET /api/declarations HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:06:19] "POST /api/logout HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:06:19] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:06:19] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:06:19] "GET /api/catalog HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:06:19] "GET /api/declarations HTTP/1.1" 200 -
+PASS: login inexistente, confirmación, registro, contraseña errónea, duplicado, cambio de cuenta, aislamiento, recuperación de historial y mostrar contraseña.

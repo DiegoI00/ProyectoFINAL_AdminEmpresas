@@ -42,3 +42,8 @@ Thumbs.db
 # Respaldos y paquetes comprimidos
 backups/
 *.zip
+
+# Respaldos de bases de datos
+*.backup
+*.bak
+*.sqlite3.*

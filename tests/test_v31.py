@@ -1,5 +1,6 @@
 import copy, sqlite3, tempfile, unittest
 from pathlib import Path
+from contextlib import closing
 from app import DEMO, Repository, clean
 from auth import Auth
 class NamingTests(unittest.TestCase):
@@ -22,7 +23,7 @@ class NamingTests(unittest.TestCase):
         for value in ('  ','a'*101,'A\nB',None):
             with self.assertRaises(ValueError): self.repo.rename(self.id,value,self.a)
     def test_migration_v3(self):
-        with sqlite3.connect(self.path) as c:
+        with closing(sqlite3.connect(self.path)) as c, c:
             c.execute('ALTER TABLE declarations DROP COLUMN name');c.execute('ALTER TABLE revisions DROP COLUMN name')
         r=Repository(self.path).get(self.id,self.a)
         self.assertEqual(r['name'],''); self.assertEqual(r['revisions'][0]['name'],''); self.assertEqual(r['data'],self.data)
