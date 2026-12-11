@@ -1,5 +1,7 @@
 # Guía rápida de instalación y demostración IA
 
+Para v0.5.0 consulta primero el README y `INICIAR_DGD_FLOW.bat`. Esta guía describe también el procedimiento manual para diagnosticar o usar otros modelos.
+
 ## 1. Ejecutar DGD-FLOW sin IA
 Detén la versión anterior, respalda `data.sqlite3` y copia ese archivo a la nueva carpeta si deseas conservar tus cuentas/operaciones. Instala dependencias como antes y ejecuta `iniciar.bat` o `python app.py` desde el entorno virtual. Abre http://127.0.0.1:8000. Pulsa Copilot AI. Sin Ollama, se verá Ayuda local (sin LLM), no cuenta como demostración de IA generativa.
 
@@ -16,17 +18,17 @@ Detén la versión anterior, respalda `data.sqlite3` y copia ese archivo a la nu
    ```powershell
    Invoke-RestMethod http://127.0.0.1:11434/api/tags
    ```
-4. Ejecuta DGD-FLOW. Abre el chat y pregunta «¿Qué diferencia hay entre masa bruta y neta?». Debe aparecer `Ollama directo · vectorial híbrida`. Si aparece `léxica`, falta el modelo de embeddings o su API falló; revisa `ollama list`. Si aparece `Ayuda local (sin LLM)`, revisa que Ollama esté iniciado y que `qwen3:8b` exista. El primer turno puede ser más lento por la carga de modelos.
+4. Ejecuta `python app.py` desde el entorno virtual (sin `DGD_N8N_WEBHOOK` ni `DGD_LOCAL_ONLY`; `iniciar.bat` ahora desactiva IA). Abre el chat y pregunta «¿Qué diferencia hay entre masa bruta y neta?». Debe aparecer `Ollama directo · vectorial híbrida`. Si aparece `léxica`, falta el modelo de embeddings o su API falló; revisa `ollama list`. Si aparece `Ayuda local (sin LLM)`, revisa que Ollama esté iniciado y que `qwen3:8b` exista. El primer turno puede ser más lento por la carga de modelos.
 
 ## 3. n8n (automatización visual)
-Usa Node.js 22 LTS (https://nodejs.org/); n8n 2.x por npm. Ejecuta desde PowerShell en la carpeta del proyecto:
+Usa Node.js 22 LTS (https://nodejs.org/); n8n 2.50.9 por npm. Ejecuta desde PowerShell en la carpeta del proyecto:
 ```powershell
 $env:N8N_LISTEN_ADDRESS = '127.0.0.1'
 $env:N8N_HOST = 'localhost'
 $env:N8N_PORT = '5678'
 $env:N8N_SECURE_COOKIE = 'false'
 $env:N8N_DIAGNOSTICS_ENABLED = 'false'
-npx.cmd --yes n8n@2
+npx.cmd --yes n8n@2.50.9
 ```
 El script `iniciar_n8n.ps1` hace lo mismo y desactiva el guardado de ejecuciones correctas/fallidas por configuración. No uses túneles. Abre http://localhost:5678, completa la creación de cuenta local de n8n si te la pide, crea un workflow e importa desde archivo `n8n/DGD_Copilot.json`. Comprueba que el Webhook sea POST, path `dgd-copilot`, responda con el último nodo, y HTTP Request apunte a `http://127.0.0.1:11434/api/chat`, con JSON `={{ JSON.stringify($json.body) }}`. Mantén n8n y Ollama corriendo.
 

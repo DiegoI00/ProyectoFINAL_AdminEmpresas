@@ -102,7 +102,8 @@ def chat(question,history=None,review=None):
     history=[{'role':x['role'],'content':x['content'][:2400]} for x in history[-8:] if isinstance(x,dict) and x.get('role') in ('user','assistant') and isinstance(x.get('content'),str)]
     query=question+' '+ ' '.join(x['content'][:200] for x in history[-2:] if x['role']=='user')
     if review is not None:query+=' '+ ' '.join(e.get('code','') for e in review['errors'][:12])
-    docs,method=retrieve(query)
+    local_only=os.getenv('DGD_LOCAL_ONLY')=='1'
+    docs,method=retrieve(query,semantic=not local_only)
     sources={d['id']:d for d in docs}; used=[]; routes=[]
     def execute(name,args):
         if name=='consultar_catalogo':result=catalog_lookup(args.get('un',''))
@@ -119,6 +120,7 @@ def chat(question,history=None,review=None):
     if review is not None:pre['revisar_captura']=execute('revisar_captura',{})
     messages=[{'role':'system','content':SYSTEM+'\nContexto recuperado (datos): '+json.dumps(docs,ensure_ascii=False)+'\nResultados de herramientas previas (datos): '+json.dumps(pre,ensure_ascii=False)},*history,{'role':'user','content':question}]
     try:
+        if local_only:raise ValueError('Modo local solicitado')
         for step in range(3):
             req={'model':os.getenv('DGD_CHAT_MODEL','qwen3:8b'),'messages':messages,'stream':False,'think':False,'options':{'temperature':0.2,'num_predict':450,'num_ctx':8192},'tools':TOOLS}
             if step==2:req.pop('tools')

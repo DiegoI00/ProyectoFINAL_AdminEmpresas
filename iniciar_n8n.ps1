@@ -6,4 +6,4 @@ $env:N8N_DIAGNOSTICS_ENABLED = 'false'
 $env:N8N_SECURE_COOKIE = 'false' # Solo entorno localhost HTTP de demostración.
 $env:EXECUTIONS_DATA_SAVE_ON_SUCCESS = 'none'
 $env:EXECUTIONS_DATA_SAVE_ON_ERROR = 'none'
-npx.cmd --yes n8n@2
+npx.cmd --yes n8n@2.50.9

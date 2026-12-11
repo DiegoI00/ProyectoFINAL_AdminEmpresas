@@ -20,5 +20,8 @@ RF-18,Renombrar cada versión sin alterar captura ni crear versión adicional.,R
 RF-19,Chat autenticado con memoria temporal y reinicio.,POST /api/copilot; static/copilot.js,test_tool_loop_and_history; browser_copilot.py
 RF-20,Recuperar documentos por embeddings y similitud híbrida; modo léxico alternativo.,copilot.retrieve; knowledge/*.md,test_vector_retrieval_and_cache; test_lexical_retrieval (embeddings simulados)
 RF-21,Consultar catálogo y controles actuales con permiso explícito; solo lectura.,copilot.chat; Validator; TOOLS,test_authenticated_review_and_privacy; test_unapproved_tool_is_rejected
-RF-22,Integrar n8n como pasarela opcional al modelo y mostrar ruta real.,DGD_N8N_WEBHOOK; n8n/DGD_Copilot.json,test_gateway_and_failover (simulado); importación real pendiente
+RF-22,Integrar n8n como pasarela opcional al modelo y mostrar ruta real.,DGD_N8N_WEBHOOK; n8n/DGD_Copilot.json,test_gateway_and_failover (simulado); ruta real: confirmación del equipo; repetir v0.5.0
 RF-23,Mostrar ayuda local no generativa al fallar el modelo.,copilot.chat fallback,test_fallback_and_unknown; browser_copilot.py
+RF-24,Separar registro y login; confirmar contraseña y distinguir errores de acceso.,auth.py; static/app.js; /api/register y /api/login,test_auth_v41
+RF-25,Resaltar campo erróneo y navegar a él desde el panel.,rules.py; static/app.js; static/style.css,test_validation_v43; browser_smoke
+RF-26,Arrancar servicios locales opcionales y mostrar diagnóstico sin alterar datos.,launcher.py; archivos .bat; iniciar_n8n.ps1,test_launcher; Windows y servicios reales pendientes

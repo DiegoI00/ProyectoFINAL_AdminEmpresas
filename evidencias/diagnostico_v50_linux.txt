@@ -1,0 +1,12 @@
+Python: 3.13.5 (entorno Linux)
+Dependencias: OK (versiones fijadas)
+LibreOffice: /usr/bin/soffice
+Ollama CLI: No detectado
+Ollama API: No disponible
+Modelos: qwen3:8b, nomic-embed-text:latest (faltantes)
+Node/npx: /opt/nvm/versions/node/v22.16.0/bin/npx
+n8n: No disponible
+Webhook: no probado (usa --probe-webhook para inferencia real).
+Puerto app 8000: libre
+
+Prueba de arranque básico Linux (launcher.py --basic --no-browser): HTTP 200; Ctrl+C y salida 0. No se probaron .bat en este entorno.

@@ -1,2 +1,7 @@
-reportlab>=4.0,<5
-python-docx>=1.1,<2
+# Entorno de referencia: Python 3.13.5. Incluye dependencias transitivas.
+reportlab==4.4.9
+python-docx==1.2.0
+Pillow==12.3.0
+charset-normalizer==3.4.7
+lxml==6.1.1
+typing-extensions==4.16.0

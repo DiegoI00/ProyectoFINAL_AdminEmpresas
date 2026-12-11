@@ -1,49 +1,30 @@
-
-# Entornos virtuales
 .venv/
 venv/
 env/
-
-# Archivos temporales de Python
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
 .pytest_cache/
-
-# Bases de datos locales
 *.sqlite3
 *.sqlite3-*
+*.sqlite3.*
 *.sqlite
 *.db
-
-# Variables de entorno y credenciales
+*.backup
+*.bak
 .env
 .env.*
 !.env.example
 *.pem
 *.key
-
-# IDE
 .idea/
 .vscode/
-
-# Servicios locales de IA
 .ollama/
 .n8n/
 node_modules/
-
-# Archivos temporales
 *.log
 *.tmp
 ~$*
 .DS_Store
 Thumbs.db
-
-# Respaldos y paquetes comprimidos
 backups/
 *.zip
-
-# Respaldos de bases de datos
-*.backup
-*.bak
-*.sqlite3.*
