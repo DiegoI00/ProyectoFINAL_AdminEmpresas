@@ -1,5 +1,4 @@
-# DGD-FLOW · v0.5.1 — candidato a entrega
-
+# DGD-FLOW 
 **Document workspace:** aplicación local para preparar declaraciones aéreas y marítimas de mercancías peligrosas, con autenticación, control documental, historial, exportación Word/PDF y Copilot con IA local. El producto es un prototipo de SaaS; no constituye un sistema de certificación ni autorización de transporte. Utilizar únicamente datos ficticios.
 
 **Equipo:** Campos Archundia Vania Aline · Ximena López Monroy · Martínez Santana Diego Maximiliano. Administración de Empresas de Software.
