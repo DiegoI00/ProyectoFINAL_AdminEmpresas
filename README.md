@@ -1,5 +1,5 @@
 # DGD-FLOW 
-**Document workspace:** aplicación local para preparar declaraciones aéreas y marítimas de mercancías peligrosas, con autenticación, control documental, historial, exportación Word/PDF y Copilot con IA local. El producto es un prototipo de SaaS; no constituye un sistema de certificación ni autorización de transporte. Utilizar únicamente datos ficticios.
+**Document workspace:** aplicación para preparar declaraciones aéreas y marítimas de mercancías peligrosas, con autenticación, control documental, historial, exportación Word/PDF y Copilot con IA en n8n.
 
 **Equipo:** Campos Archundia Vania Aline · Ximena López Monroy · Martínez Santana Diego Maximiliano. Administración de Empresas de Software.
 
@@ -85,16 +85,3 @@ Para una evaluación rápida: crea una cuenta ficticia, carga el ejemplo de bate
 
 Arquitectura: navegador → Python/SQLite, y de forma opcional Python → n8n → Ollama (chat) y Python → Ollama (embeddings); si n8n falla se intenta chat directo. El agente se implementa en Python, no en un nodo AI Agent de n8n. El RAG recupera tres fragmentos de un corpus Markdown mediante similitud coseno 70% + léxica 30%, con respaldo léxico. Las tres herramientas son de solo lectura.
 
-## 7. Seguridad y datos
-
-No subir `.venv`, `data.sqlite3`, respaldos, contraseñas, tokens ni configuraciones locales de n8n. Mantén servicios en loopback, sin túneles. Cada instalación tiene sus propias cuentas; no hay servidor central. Para respaldar la base, detén la aplicación y copia el archivo fuera del repositorio. Contraseñas con PBKDF2-SHA256 y sal; sesión de 8 h. No incluye HTTPS, MFA, recuperación de contraseña o límites de intentos. El webhook local no tiene autenticación propia. Los archivos son borradores sin firma, sujetos a revisión profesional. No cubre toda la reglamentación ni clasificación, cantidades, exenciones, segregación, variaciones o aceptación. No usar para embarques reales.
-
-## 8. Documentación y entrega
-
-- [Informe consolidado](docs/final/DGD_FLOW_Informe_v50.pdf) y [UML editable](docs/UML.md).
-- [Requerimientos funcionales](docs/final/requerimientos_funcionales.csv) y [no funcionales](docs/final/requerimientos_no_funcionales.csv).
-- [Guion y publicación final](docs/GUIA_ENTREGA.md).
-- [Cambios v0.5.1](docs/CAMBIOS_V51.md), [v0.5.0](docs/CAMBIOS_V50.md) y adendas anteriores.
-- Evidencias: `evidencias/v41_login.png`, `v41_register.png`, `v43_validacion.png`, `v43_errores_restantes.png`, `exportaciones/`, pruebas de cada versión.
-
-Roles de trabajo propuestos para ratificación del equipo: Vania (investigación/requisitos), Ximena (UX, documentación y demo), Diego (integración, pruebas y publicación). El historial de commits refleja las aportaciones reales desde que se creó el repositorio. La etiqueta final `v1.0.0` debe publicarse después de validar en el equipo de exposición y en GitHub Actions. Si el repositorio es privado, invitar al docente.
