@@ -1,46 +1,61 @@
+
 name: DGD-FLOW tests
+
 on:
   push:
     branches: [main]
   pull_request:
   workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
   test:
     strategy:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest]
+
     runs-on: ${{ matrix.os }}
     timeout-minutes: 25
+
     steps:
       - uses: actions/checkout@v6
+
       - uses: actions/setup-python@v6
         with:
           python-version: '3.13.5'
           cache: pip
+
       - name: Install LibreOffice (Linux)
         if: runner.os == 'Linux'
         run: sudo apt-get update && sudo apt-get install -y libreoffice-writer
+
       - name: Install LibreOffice (Windows)
         if: runner.os == 'Windows'
         shell: pwsh
         run: choco install libreoffice --yes --no-progress
+
       - name: Test Windows installer
         if: runner.os == 'Windows'
         shell: cmd
         run: call instalar.bat
+
       - name: Install pinned packages (Linux)
         if: runner.os == 'Linux'
-        run: python -m pip install --only-binary=:all: -r requirements.txt
+        run: >-
+          python -m pip install --only-binary=:all: -r requirements.txt
+
       - name: Verify dependencies (Linux)
         if: runner.os == 'Linux'
         run: python -m pip check
-      - name: Run suite (Linux, real PDF conversion, mocked IA)
+
+      - name: Run suite (Linux)
         if: runner.os == 'Linux'
         run: python -W error::ResourceWarning -m unittest discover -s tests -v
-      - name: Run suite in installed environment (Windows)
+
+      - name: Run suite (Windows)
         if: runner.os == 'Windows'
         shell: pwsh
         run: .\.venv\Scripts\python.exe -W error::ResourceWarning -m unittest discover -s tests -v
