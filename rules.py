@@ -15,10 +15,12 @@ CATALOG={
  'UN 3077':('Environmentally hazardous substance, solid, n.o.s.','9','III','chemical'),
 }
 SOURCE='IATA Battery Guidance 2026; BAM DGG-Info; IMDG 42-24 (revisión externa pendiente)'
-NOTICE='Controles parciales de demostración, no dictamen. No se verifican límites de cantidad, embalaje real, excepciones, segregación, variaciones ni aceptación. Revisión profesional obligatoria.'
+NOTICE='Alcance del control: revisión de captura y referencias disponibles. Revisión profesional pendiente antes de utilizar el documento.'
 def demo_rules(data):
  errors=[]; warnings=[]
- def emit(dst,n,k,code,msg): dst.append({'field':f'items.{n}.{k}','code':code,'message':f'Línea {n+1} · {code}: {msg}'})
+ def emit(dst,n,k,code,msg):
+  field='aircraft' if code=='BAT-03' else f'items.{n}.{k}'
+  dst.append({'field':field,'item_index':n,'code':code,'message':f'Línea {n+1} · {code}: {msg}'})
  for n,x in enumerate(data.get('items',[])):
   def e(k,c,m): emit(errors,n,k,c,m)
   def w(k,c,m): emit(warnings,n,k,c,m)
@@ -39,9 +41,9 @@ def demo_rules(data):
   elif pg and pg!='N/A' and x.get('group')!=pg:e('group','DG-02',f'Grupo de embalaje inconsistente con la entrada de referencia ({pg}).')
   elif family=='chemical' and not pg and x.get('group') not in ('I','II','III'):e('group','CHEM-01','Capture el grupo de embalaje según la clasificación verificada.')
   if family=='battery':
-   if x.get('battery_condition')!='normal':e('battery_condition','BAT-01','Condición dañada, defectuosa o desconocida: fuera del flujo ordinario de este MVP; escalar a especialista.')
-   if x.get('test_summary')!='yes':e('test_summary','BAT-02','Falta confirmar disponibilidad de evidencia UN 38.3; excepciones no soportadas.')
-   if mode=='air' and un in ('UN 3480','UN 3090') and data.get('aircraft')=='PAX':e('un','BAT-03','Baterías expedidas solas: el flujo aéreo ordinario del MVP no admite aeronave de pasajeros.')
+   if x.get('battery_condition')!='normal':e('battery_condition','BAT-01','Condición dañada, defectuosa o desconocida: fuera del alcance del flujo de captura; escalar a especialista.')
+   if x.get('test_summary')!='yes':e('test_summary','BAT-02','Falta confirmar la disponibilidad de evidencia UN 38.3. Las excepciones requieren revisión especializada.')
+   if mode=='air' and un in ('UN 3480','UN 3090') and data.get('aircraft')=='PAX':e('aircraft','BAT-03','Baterías expedidas solas: la modalidad de aeronave de pasajeros no está admitida para esta entrada en el flujo disponible. Verifica la configuración de transporte.')
    if mode=='air':
     allowed={'UN 3480':{'965'},'UN 3090':{'968'},'UN 3481':{'966','967'},'UN 3091':{'969','970'}}[un]
     match=re.match(r'^(?:PI\s*)?(\d{3})(?:\s|$)',x.get('instruction','').upper())

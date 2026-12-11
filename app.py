@@ -44,7 +44,7 @@ class Validator:
         if mode=='air' and data.get('awb') and not re.fullmatch(r'\d{3}-\d{8}',data['awb']): add('awb','AWB: use el formato 000-00000000.')
         for k in ('origin','destination'):
             if mode=='air' and data.get(k) and not re.fullmatch('[A-Z]{3}',data[k]): add(k,f'{FIELDS[k]}: use tres letras mayúsculas.')
-        if data.get('origin') and data['origin']==data.get('destination'): add('destination','Salida y destino deben ser diferentes en esta demo.')
+        if data.get('origin') and data['origin']==data.get('destination'): add('destination','Salida y destino deben ser diferentes.')
         if mode=='air' and data.get('aircraft') and data['aircraft'] not in ('PAX','CAO'): add('aircraft','Seleccione un tipo de aeronave.')
         if not data.get('items'): add('items','Agregue al menos una línea de mercancía.')
         for n,item in enumerate(data.get('items',[])):
@@ -80,14 +80,15 @@ class Validator:
                     try:
                         q=float(data[k]);assert math.isfinite(q) and q>0
                     except (ValueError,AssertionError):add(k,'Masa debe ser positiva y finita.')
-            if len(data.get('items',[]))>3:add('items','La plantilla de una página admite hasta tres líneas en esta demo.')
+            if len(data.get('items',[]))>3:add('items','La plantilla de una página admite hasta tres líneas.')
             for k,limit in {'shipper':160,'consignee':100,'notes':160,'awb':35,'origin':45,'destination':45,'vessel':45,'shipper_ref':35,'forwarder_ref':35,'prepared_by':45,'final_destination':45,'container':35,'seal':25,'container_type':25,'tare':12,'gross_total':12,'place_date':40}.items():
                 if len(data.get(k,''))>limit:add(k,f'La plantilla admite hasta {limit} caracteres en este campo.')
             for n,x in enumerate(data.get('items',[])):
                 if sum(len(x.get(k,'')) for k in ('name','technical_name','packaging','marks','authorization','gross_mass','net_mass','cube','packages','un','hazard','subsidiary','group'))>200:add(f'items.{n}.name','Descripción demasiado larga para la plantilla de una página.')
         if mode=='air':
             for n,x in enumerate(data.get('items',[])):
-                if x.get('hazard')=='7' or x.get('subsidiary')=='7':add(f'items.{n}.hazard','Clase 7 fuera del alcance de la plantilla aérea no radiactiva.')
+                for k in ('hazard','subsidiary'):
+                    if x.get(k)=='7':add(f'items.{n}.{k}','Clase 7 fuera del alcance de la plantilla aérea no radiactiva.')
             for k,limit in {'shipper':160,'consignee':160,'notes':180,'shipper_ref':35,'prepared_by':45}.items():
                 if len(data.get(k,''))>limit or data.get(k,'').count('\n')>4:add(k,f'La plantilla aérea admite hasta {limit} caracteres y cinco líneas en este campo.')
             for n,x in enumerate(data.get('items',[])):

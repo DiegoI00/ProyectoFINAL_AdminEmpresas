@@ -1,4 +1,4 @@
-# DGD-FLOW v0.4.1 — MVP académico con Copilot
+# DGD-FLOW v0.4.3 — Control documental y Copilot
 
 Administración de Empresas | Campos Archundia Vania Aline, Ximena López Monroy, Martínez Santana Diego Maximiliano.
 
@@ -47,7 +47,7 @@ O ejecuta `iniciar.bat`. Abre http://127.0.0.1:8000. Python 3.10+; internet solo
 
 ## Demostración
 - Selecciona «Crear cuenta», confirma la contraseña y registra una cuenta local, por ejemplo `diego.demo` con una contraseña ficticia de al menos 8 caracteres. No existe contraseña predeterminada. El registro inicia sesión. Después puedes salir y volver a entrar.
-- Nueva declaración > selecciona «Baterías aéreo» > Cargar caso demo > Validar datos. Los datos son deliberadamente incorrectos. Observa DG-02, BAT-02 y BAT-03. En el caso ficticio cambia aeronave a CAO, grupo a N/A y evidencia de UN 38.3 a yes (solo simulación). Guarda y descarga Word o PDF aéreo. Las advertencias permanecen.
+- Nueva declaración > selecciona «Baterías aéreo» > Cargar ejemplo > Validar datos. Los datos son deliberadamente incorrectos. Observa DG-02, BAT-02 y BAT-03. En el caso ficticio cambia aeronave a CAO, grupo a N/A y evidencia de UN 38.3 a yes (solo simulación). Guarda y descarga Word o PDF aéreo. Las advertencias permanecen.
 - Selecciona «Amortiguador marítimo» y carga. Se detectan DG-01 y SHOCK-01; corrige clase del ejemplo a 2.2 y agrega referencia ficticia FICHA-DEMO-01. La advertencia de no exención automática permanece.
 - «Químico marítimo»: se detectan grupo, referencia SDS y masa bruta menor que la neta. En el ejemplo cambia grupo a II, referencia a SDS-DEMO, masa bruta a 5. Guarda y descarga Word o PDF basado en la plantilla. No firmar ni usar en transporte.
 - Crea otra cuenta y demuestra que no ve las operaciones de la anterior.
@@ -89,3 +89,6 @@ No se incluye licencia del contenido reglamentario ni se pretende reproducir una
 - Roles propuestos (pendientes de confirmación): Vania, investigación y requisitos; Ximena, UX, documentación y demostración; Diego, integración, pruebas y publicación.
 - Objetivo: demostrar un flujo de captura, control parcial, persistencia y exportación de borradores con separación por cuenta. No se requieren variables de entorno para ejecución; parámetros opcionales `--port` y `--db`.
 - Evidencias: `evidencias/v2_login.png`, `evidencias/v2_baterias.png` (capturas históricas de funciones conservadas), `evidencias/exportaciones/` (salidas v0.3), `evidencias/pruebas_v3_repetidas.txt` (20 pruebas repetidas).
+
+## Control documental v0.4.3
+Los errores incluyen el campo afectado y, cuando aplica, el número de mercancía. Pulsa «Ir al campo» para ubicarlo. Las advertencias permanecen diferenciadas. Consulta `docs/CAMBIOS_V43.md` para el alcance y las pruebas. Los archivos exportados son borradores sin firma sujetos a revisión profesional.
