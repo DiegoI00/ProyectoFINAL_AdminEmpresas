@@ -1,0 +1,20 @@
+CREATE TABLE IF NOT EXISTS declarations (
+ id INTEGER PRIMARY KEY AUTOINCREMENT,
+ name TEXT NOT NULL DEFAULT '',
+ data TEXT NOT NULL,
+ status TEXT NOT NULL CHECK(status IN ('incomplete','ready')),
+ created_at TEXT NOT NULL,
+ updated_at TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS revisions (
+ id INTEGER PRIMARY KEY AUTOINCREMENT,
+ declaration_id INTEGER NOT NULL REFERENCES declarations(id),
+ version INTEGER NOT NULL,
+ name TEXT NOT NULL DEFAULT '',
+ data TEXT NOT NULL,
+ errors TEXT NOT NULL,
+ created_at TEXT NOT NULL,
+ UNIQUE(declaration_id, version)
+);
+CREATE TABLE IF NOT EXISTS users(id INTEGER PRIMARY KEY,username TEXT UNIQUE NOT NULL,salt TEXT NOT NULL,digest TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS sessions(token TEXT PRIMARY KEY,user_id INTEGER NOT NULL REFERENCES users(id),expires REAL NOT NULL);

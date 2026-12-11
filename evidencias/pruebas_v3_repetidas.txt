@@ -1,0 +1,175 @@
+test_demo_complete (test_app.Tests.test_demo_complete) ... ok
+test_duplicate (test_app.Tests.test_duplicate) ... ok
+test_formats (test_app.Tests.test_formats) ... ok
+test_missing (test_app.Tests.test_missing) ... ok
+test_no_items (test_app.Tests.test_no_items) ... ok
+test_nonfinite (test_app.Tests.test_nonfinite) ... ok
+test_pdf (test_app.Tests.test_pdf) ... /opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f65d6b970>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f65d6bb50>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64e5cc70>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64e5d3f0>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64e5d4e0>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64e5d5d0>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64e5d7b0>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64e5d990>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64e5da80>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64e5dd50>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64e5ea70>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64e5ec50>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec0400>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_versions (test_app.Tests.test_versions) ... ok
+test_full_flow (test_v2.HTTPTests.test_full_flow) ... 127.0.0.1 - - [09/Dec/2026 02:22:36] "GET /api/declarations HTTP/1.1" 401 -
+127.0.0.1 - - [09/Dec/2026 02:22:36] "POST /api/register HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:22:36] "POST /api/register HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:22:36] "POST /api/declarations HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:22:36] "GET /api/declarations/1/docx HTTP/1.1" 409 -
+127.0.0.1 - - [09/Dec/2026 02:22:36] "GET /api/declarations/1 HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 02:22:36] "POST /api/declarations/1 HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 02:22:36] "GET /api/declarations/1/docx HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 02:22:36] "GET /api/declarations HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:22:36] "POST /api/declarations/1 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:22:36] "GET /api/declarations/1/docx HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:22:38] "GET /api/declarations/1/pdf HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:22:38] "GET /api/declarations/1/pdf HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 02:22:38] "POST /api/declarations HTTP/1.1" 200 -
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec0c70>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec09a0>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec18a0>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec16c0>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec1990>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec1b70>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec1c60>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec1e40>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec1f30>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec2110>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec2200>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec25c0>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec26b0>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec24d0>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec2980>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec23e0>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec2b60>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec2a70>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec3010>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec2f20>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec32e0>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec22f0>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec2890>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec2e30>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec34c0>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec3790>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec3880>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec3970>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec3a60>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+127.0.0.1 - - [09/Dec/2026 02:22:39] "GET /api/declarations/2/pdf HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:22:39] "GET /api/declarations/2/docx HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:22:39] "POST /api/logout HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:22:39] "GET /api/declarations/1 HTTP/1.1" 401 -
+127.0.0.1 - - [09/Dec/2026 02:22:39] "POST /api/login HTTP/1.1" 401 -
+127.0.0.1 - - [09/Dec/2026 02:22:39] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:22:39] "GET /api/declarations HTTP/1.1" 200 -
+ok
+test_battery_documentation_and_condition (test_v2.RulesTests.test_battery_documentation_and_condition) ... ok
+test_battery_passenger (test_v2.RulesTests.test_battery_passenger) ... ok
+test_battery_valid_demo (test_v2.RulesTests.test_battery_valid_demo) ... ok
+test_chemical (test_v2.RulesTests.test_chemical) ... ok
+test_environmental (test_v2.RulesTests.test_environmental) ... ok
+test_shock (test_v2.RulesTests.test_shock) ... ok
+test_unknown_warns (test_v2.RulesTests.test_unknown_warns) ... ok
+test_air_fields_and_unsigned (test_v3.ExportTests.test_air_fields_and_unsigned) ... ok
+test_air_multipage (test_v3.ExportTests.test_air_multipage) ... /opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5f64ec2c50>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_radioactive_not_supported (test_v3.ExportTests.test_radioactive_not_supported) ... ok
+test_sea_template (test_v3.ExportTests.test_sea_template) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 5.603s
+
+OK

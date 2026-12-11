@@ -1,0 +1,139 @@
+test_demo_complete (test_app.Tests.test_demo_complete) ... ok
+test_duplicate (test_app.Tests.test_duplicate) ... ok
+test_formats (test_app.Tests.test_formats) ... ok
+test_missing (test_app.Tests.test_missing) ... ok
+test_no_items (test_app.Tests.test_no_items) ... ok
+test_nonfinite (test_app.Tests.test_nonfinite) ... ok
+test_pdf (test_app.Tests.test_pdf) ... ok
+test_versions (test_app.Tests.test_versions) ... ok
+test_full_flow (test_v2.HTTPTests.test_full_flow) ... 127.0.0.1 - - [09/Dec/2026 01:34:54] "GET /api/declarations HTTP/1.1" 401 -
+127.0.0.1 - - [09/Dec/2026 01:34:54] "POST /api/register HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:34:54] "POST /api/register HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:34:54] "POST /api/declarations HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:34:54] "GET /api/declarations/1/docx HTTP/1.1" 409 -
+127.0.0.1 - - [09/Dec/2026 01:34:54] "GET /api/declarations/1 HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 01:34:54] "POST /api/declarations/1 HTTP/1.1" 404 -
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed1483b970>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed1483bb50>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed1391cc70>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed1391d3f0>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed1391d4e0>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed1391d5d0>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed1391d7b0>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed1391d990>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed1391da80>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed1391dd50>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed1391ea70>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed1391ec50>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed13988400>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed13988c70>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed139889a0>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed13988b80>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed13988f40>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed13989030>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed13989120>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed13989300>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed139896c0>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed139897b0>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed139898a0>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed13989990>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed139894e0>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed13989a80>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed13989c60>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed13989d50>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed13989e40>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed1398a020>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed1398a110>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed1398a2f0>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fed1398a3e0>
+  for i, one_value in enumerate(values):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+127.0.0.1 - - [09/Dec/2026 01:34:54] "GET /api/declarations/1/docx HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 01:34:54] "GET /api/declarations HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:34:54] "POST /api/declarations/1 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:34:54] "GET /api/declarations/1/docx HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:34:54] "GET /api/declarations/1/pdf HTTP/1.1" 409 -
+127.0.0.1 - - [09/Dec/2026 01:34:54] "POST /api/declarations HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:34:54] "GET /api/declarations/2/pdf HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:34:54] "POST /api/logout HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:34:54] "GET /api/declarations/1 HTTP/1.1" 401 -
+127.0.0.1 - - [09/Dec/2026 01:34:54] "POST /api/login HTTP/1.1" 401 -
+127.0.0.1 - - [09/Dec/2026 01:34:55] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:34:55] "GET /api/declarations HTTP/1.1" 200 -
+ok
+test_battery_documentation_and_condition (test_v2.RulesTests.test_battery_documentation_and_condition) ... ok
+test_battery_passenger (test_v2.RulesTests.test_battery_passenger) ... ok
+test_battery_valid_demo (test_v2.RulesTests.test_battery_valid_demo) ... ok
+test_chemical (test_v2.RulesTests.test_chemical) ... ok
+test_environmental (test_v2.RulesTests.test_environmental) ... ok
+test_shock (test_v2.RulesTests.test_shock) ... ok
+test_unknown_warns (test_v2.RulesTests.test_unknown_warns) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.974s
+
+OK

@@ -1,0 +1,237 @@
+....../opt/pyvenv/lib/python3.13/site-packages/docx/enum/base.py:53: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d272ff970>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/enum/base.py:53: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d272ffd30>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/enum/base.py:53: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26594d60>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/enum/base.py:53: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d265954e0>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/enum/base.py:53: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d265955d0>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/enum/base.py:53: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d265956c0>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/enum/base.py:53: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d265958a0>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/enum/base.py:53: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26595a80>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/enum/base.py:53: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26595b70>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/enum/base.py:53: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26595e40>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/enum/base.py:53: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26596b60>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/enum/base.py:53: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26596d40>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/enum/base.py:53: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d264544f0>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..127.0.0.1 - - [09/Dec/2026 02:53:45] "GET /api/declarations HTTP/1.1" 401 -
+127.0.0.1 - - [09/Dec/2026 02:53:45] "POST /api/register HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:53:45] "POST /api/register HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:53:45] "POST /api/declarations HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:53:45] "GET /api/declarations/1/docx HTTP/1.1" 409 -
+127.0.0.1 - - [09/Dec/2026 02:53:45] "GET /api/declarations/1 HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 02:53:45] "POST /api/declarations/1 HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 02:53:45] "GET /api/declarations/1/docx HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 02:53:45] "GET /api/declarations HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:53:45] "POST /api/declarations/1/name HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 02:53:45] "POST /api/declarations/1/revisions/1/name HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 02:53:45] "POST /api/declarations/1/name HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:53:45] "POST /api/declarations/1/revisions/1/name HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:53:45] "POST /api/declarations/1 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:53:45] "GET /api/declarations/1/docx HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:53:46] "GET /api/declarations/1/pdf HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:53:46] "GET /api/declarations/1/pdf HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 02:53:46] "POST /api/declarations HTTP/1.1" 200 -
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26596d40>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26596b60>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26595e40>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26595b70>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26595a80>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d265958a0>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d265955d0>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d272ff970>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26454d60>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d264544f0>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d264556c0>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26455990>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d264558a0>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26455b70>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26594d60>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26455d50>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26455c60>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26456020>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26456200>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d264562f0>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d264566b0>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d264567a0>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26456980>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26456a70>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26456890>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26456b60>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26457100>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26457010>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d264573d0>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d264572e0>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d264574c0>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26456e30>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26456f20>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d264571f0>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d264575b0>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d264576a0>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26457790>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26457880>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26457970>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26457c40>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26457e20>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26457f10>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26348220>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26348400>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d263484f0>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d263485e0>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d263486d0>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/DGD-FLOW-v3.1/rules.py:25: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d263487c0>
+  un=x.get('un'); entry=CATALOG.get(un); mode=data.get('mode','air')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+127.0.0.1 - - [09/Dec/2026 02:53:48] "GET /api/declarations/2/pdf HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:53:48] "GET /api/declarations/2/docx HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:53:48] "POST /api/logout HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:53:48] "GET /api/declarations/1 HTTP/1.1" 401 -
+127.0.0.1 - - [09/Dec/2026 02:53:48] "POST /api/login HTTP/1.1" 401 -
+127.0.0.1 - - [09/Dec/2026 02:53:48] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 02:53:48] "GET /api/declarations HTTP/1.1" 200 -
+........./opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26456d40>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26457a60>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d264576a0>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26457970>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d264575b0>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26456f20>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d26456e30>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/docx/oxml/xmlchemy.py:692: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1d264574c0>
+  return super().xpath(xpath_str, namespaces=nsmap)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.......
+----------------------------------------------------------------------
+Ran 24 tests in 5.853s
+
+OK

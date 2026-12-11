@@ -1,0 +1,29 @@
+sequenceDiagram
+ actor U as Operador
+ participant UI as Interfaz
+ participant H as Handler
+ participant A as Auth
+ participant R as Repository
+ participant V as Validator
+ participant E as Exportador
+ U->>UI: Guardar
+ UI->>H: POST /api/declarations
+ H->>A: user(token)
+ A-->>H: Usuario válido
+ H->>V: validate(data)
+ V-->>H: Errores
+ H->>R: save(data, errors, owner)
+ R-->>H: Registro y revisión
+ H-->>UI: 200 estado e historial
+ U->>UI: Solicitar Word o PDF
+ UI->>H: GET /api/declarations/id/docx o pdf
+ H->>A: user(token)
+ H->>R: get(id, owner)
+ H->>V: validate(data)
+ alt errores bloqueantes
+ H-->>UI: 409
+ else sin errores
+ H->>E: word_bytes(record) o generate(record)
+ E-->>H: Archivo o error de conversión
+ H-->>UI: Descarga o error
+ end

@@ -1,0 +1,24 @@
+﻿ID,Descripción,Implementación,Verificación
+RF-01,Registrar cuenta local e iniciar sesión; rechazar credenciales inválidas.,"Auth.register/login; POST /api/register, /api/login",HTTPTests.test_full_flow
+RF-02,Cerrar sesión e impedir acceso API sin sesión válida.,"Auth.user/logout; /api/me, /api/logout",HTTPTests.test_full_flow
+RF-03,Consultar y buscar operaciones propias; mostrar estado y versión.,Repository.list(owner); renderList(),HTTPTests.test_full_flow; interfaz v0.2
+RF-04,"Capturar y editar partes, transporte y líneas según modalidad aérea o marítima.",clean(); fill(); renderItems(),test_formats; test_sea_template
+RF-05,Cargar casos ficticios y sugerir datos de 11 referencias UN del catálogo.,/api/demo; /api/catalog; CATALOG; renderItems(),test_battery_valid_demo; interfaz v0.2
+RF-06,"Validar campos obligatorios, formatos, cantidades, masas y límites de plantilla.",Validator.validate(),test_missing; test_formats; test_nonfinite; test_no_items; test_chemical
+RF-07,Aplicar reglas específicas por familia y modalidad con códigos de error.,rules.demo_rules(); /api/validate,RulesTests (7 casos)
+RF-08,"Mostrar errores bloqueantes y advertencias diferenciadas, sin dictamen.",/api/validate; rules.NOTICE,test_unknown_warns; test_shock; interfaz v0.2
+RF-09,Guardar capturas completas e incompletas con estado y nueva revisión.,Repository.save(); POST /api/declarations[/id],test_versions; HTTPTests.test_full_flow
+RF-10,Abrir una operación y consultar versiones anteriores.,Repository.get(); /api/declarations/id,test_versions; HTTPTests.test_full_flow
+RF-11,Duplicar una captura sin modificar la original hasta guardar un nuevo registro.,"openRecord(id,true); Repository.save()",test_duplicate; prueba interfaz previa
+RF-12,Exportar Word mediante plantilla de la modalidad del registro guardado.,pdf_export.word_bytes(); air_export/word_export,test_air_fields_and_unsigned; test_sea_template; HTTPTests.test_full_flow
+RF-13,Exportar PDF desde el mismo Word mediante conversor local; informar si falla.,PDFService.generate(); pdf_export.generate(),test_pdf; HTTPTests.test_full_flow; aviso revisado en código
+RF-14,Revalidar en servidor y bloquear descargas con errores; exigir sesión y propietario.,Handler.do_GET(); Repository.get(),HTTPTests.test_full_flow
+RF-15,"Paginar salida aérea (3 líneas/página, máximo 20) y restringir marítimo a 3 líneas.",air_export.generate(); Validator.validate(),test_air_multipage; test_radioactive_not_supported; límite marítimo revisado en código
+RF-16,Revalidar automáticamente tras la primera validación o guardado; conservar errores restantes.,changed(); refreshValidation(); POST /api/validate,browser_smoke.py
+RF-17,Renombrar declaración y buscar por su nombre.,Repository.rename(); /api/declarations/{id}/name,test_v31; browser_smoke.py
+RF-18,Renombrar cada versión sin alterar captura ni crear versión adicional.,Repository.rename(); /api/declarations/{id}/revisions/{version}/name,test_v31; browser_smoke.py
+RF-19,Chat autenticado con memoria temporal y reinicio.,POST /api/copilot; static/copilot.js,test_tool_loop_and_history; browser_copilot.py
+RF-20,Recuperar documentos por embeddings y similitud híbrida; modo léxico alternativo.,copilot.retrieve; knowledge/*.md,test_vector_retrieval_and_cache; test_lexical_retrieval (embeddings simulados)
+RF-21,Consultar catálogo y controles actuales con permiso explícito; solo lectura.,copilot.chat; Validator; TOOLS,test_authenticated_review_and_privacy; test_unapproved_tool_is_rejected
+RF-22,Integrar n8n como pasarela opcional al modelo y mostrar ruta real.,DGD_N8N_WEBHOOK; n8n/DGD_Copilot.json,test_gateway_and_failover (simulado); importación real pendiente
+RF-23,Mostrar ayuda local no generativa al fallar el modelo.,copilot.chat fallback,test_fallback_and_unknown; browser_copilot.py

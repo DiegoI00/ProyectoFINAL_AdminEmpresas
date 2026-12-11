@@ -1,0 +1,13 @@
+﻿ID,Descripción,Evidencia / criterio
+RNF-01,Aislamiento por cuenta: acceso cruzado denegado.,Consultas por owner_id; prueba HTTP de dos cuentas.
+RNF-02,No guardar contraseñas en claro; sesiones con caducidad.,"PBKDF2-SHA256, 310 000 iteraciones, sal aleatoria; token hash; 8 h."
+RNF-03,Persistencia local y recuperación de revisiones.,SQLite; esquema y transacciones; test_versions.
+RNF-04,Compatibilidad objetivo: Python 3.10+ y navegador moderno.,LibreOffice probado en Linux; Word COM en Windows pendiente.
+RNF-05,"Mantenibilidad: separar autenticación, reglas, repositorio y exportación.","auth.py, rules.py, app.py, air_export.py, word_export.py, pdf_export.py."
+RNF-06,Contener tamaño de entrada y número de líneas.,JSON hasta 200 000 bytes; máximo 20 líneas; marítimo 3.
+RNF-07,Usabilidad: captura guiada en español y mensajes de error.,"Etiquetas, selección de catálogo, errores y advertencias; sin auditoría WCAG."
+RNF-08,Evitar apariencia de aprobación regulatoria.,Borrador académico sin firma; aviso de revisión profesional.
+RNF-09,Operar localmente sin servicios cloud en ejecución.,Loopback 127.0.0.1; SQLite; archivos y conversor local.
+RNF-10,Tiempo de respuesta objetivo: captura típica < 2 s; PDF sin garantía.,Meta propuesta no medida; conversor con timeout de 45 s por intento.
+RNF-11,Minimizar datos y limitar servicios IA a loopback; no persistir chat en la aplicación.,test_local_only; test_authenticated_review_and_privacy; reinicio de memoria en navegador; configuración n8n local pendiente
+RNF-12,Mantener flujo convencional independiente de IA; restringir herramientas a solo lectura.,test_unapproved_tool_is_rejected; test_fallback_and_unknown; pruebas de regresión

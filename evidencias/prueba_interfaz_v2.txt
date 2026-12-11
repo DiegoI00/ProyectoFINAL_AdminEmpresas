@@ -1,0 +1,19 @@
+127.0.0.1 - - [09/Dec/2026 01:35:21] "GET /api/me HTTP/1.1" 401 -
+127.0.0.1 - - [09/Dec/2026 01:35:21] "POST /api/register HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:35:21] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:35:21] "GET /api/catalog HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:35:21] "GET /api/declarations HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:35:22] "GET /api/demo HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:35:22] "POST /api/validate HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:35:22] "POST /api/validate HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:35:22] "POST /api/declarations HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:35:22] "POST /api/validate HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:35:22] "POST /api/declarations/1 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:35:22] "GET /api/declarations HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:35:22] "GET /api/demo HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:35:22] "POST /api/validate HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:35:22] "POST /api/validate HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:35:22] "POST /api/declarations HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:35:23] "GET /api/declarations/2/docx HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 01:35:23] "POST /api/logout HTTP/1.1" 200 -
+PASS: registro, login, batería con errores, corrección, historial, químico marítimo, Word, logout.
