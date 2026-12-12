@@ -1,7 +1,5 @@
 # UML y cronograma — DGD-FLOW v0.5.0
 
-Diagramas de diseño correspondientes al código; las entidades de datos no son clases Python independientes. Los servicios IA son opcionales. No hay despliegue cloud ni usuarios empresariales compartidos.
-
 ## 1. Casos de uso
 ```mermaid
 flowchart LR
