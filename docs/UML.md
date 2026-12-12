@@ -90,45 +90,7 @@ classDiagram
  Declaration "1" *-- "1..*" Revision
 ```
 `PDFService` encapsula la conversión; Handler utiliza también las funciones exportadoras directamente. Copilot, RAG y reglas son módulos funcionales, no clases ficticias.
-## 3. Secuencia: autenticación, captura y consulta IA
-```mermaid
-sequenceDiagram
- actor U as Operador
- participant W as Web
- participant H as Handler
- participant A as Auth / Repository
- participant C as Validator / Copilot
- participant N as n8n opcional
- participant O as Ollama
- U->>W: Registro o login
- W->>H: POST /api/register o login
- H->>A: Hash, consulta y sesión
- A-->>H: Token / error
- H-->>W: Cookie / mensaje
- U->>W: Validar captura
- W->>H: POST /api/validate
- H->>C: Validar reglas
- C-->>W: Errores y advertencias vía Handler
- U->>W: Pregunta y permiso opcional
- W->>H: POST /api/copilot
- H->>A: Verificar sesión
- H->>C: Controles autorizados y consulta
- C->>O: Embeddings
- alt n8n disponible
- C->>N: Chat y herramientas
- N->>O: POST /api/chat
- O-->>N: Resultado
- N-->>C: Respuesta
- else Ollama directo
- C->>O: Chat directo
- O-->>C: Resultado
- end
- opt Herramienta permitida
- C->>C: Consulta de solo lectura; hasta tres rondas
- end
- C-->>H: Texto, fuentes y ruta / ayuda local
- H-->>W: JSON
-```
+
 ## 4. Actividades: captura y exportación
 ```mermaid
 flowchart TD
