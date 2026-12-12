@@ -181,4 +181,3 @@ gantt
  Reproducibilidad y pruebas :d, after c, 1d
  Cierre y video :e, after d, 1d
 ```
-Las fechas del diagrama son ilustrativas para representar una secuencia, no fechas reales; ratificar cronograma con el equipo.
