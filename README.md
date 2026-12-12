@@ -10,7 +10,6 @@ DGD-FLOW centraliza la captura de declaraciones aéreas y marítimas, identifica
 
 [Repositorio](https://github.com/DiegoI00/ProyectoFINAL_AdminEmpresas) · [Pruebas automáticas](https://github.com/DiegoI00/ProyectoFINAL_AdminEmpresas/actions) · [Guía de IA](docs/GUIA_IA.md) · [Diagramas UML](docs/UML.md)
 
-> Alcance: prototipo funcional ejecutado localmente. Los controles son parciales y los documentos exportados son borradores sin firma; no certifican cumplimiento ni autorizan el transporte. Utilizar únicamente datos ficticios.
 
 ## Índice
 
@@ -269,76 +268,8 @@ Para utilizar exclusivamente el sistema sin IA:
 
 Para cerrar: presionar `Ctrl+C` en la terminal de DGD-FLOW; si se desea apagar n8n, presionar `Ctrl+C` en su propia terminal. Ollama de escritorio puede permanecer activo en segundo plano. No es necesario volver a descargar modelos ni importar el workflow al día siguiente.
 
-## 6. Demostración del sistema
 
-Recorrido sugerido para evaluación (usar solo datos ficticios):
-
-1. Registrar una cuenta e iniciar sesión. Intentar iniciar sesión con un usuario inexistente para comprobar los mensajes de autenticación.
-2. Cargar el ejemplo de baterías aéreas y validar. Observar las inconsistencias, los campos resaltados y la opción **Ir al campo** del panel de control documental.
-3. Abrir Copilot, habilitar **Compartir controles de la captura** y preguntar «¿Qué errores quedan en mi captura?». Comparar con el panel, desplegar las fuentes recuperadas y las herramientas utilizadas.
-4. Para el ejemplo ficticio exclusivamente, corregir el selector de aeronave a CAO, grupo de embalaje a N/A y confirmación de evidencia UN 38.3 a sí, como indica el guion de prueba. En un envío real se requiere documentación y revisión profesional; no se debe confirmar evidencia que no existe.
-5. Guardar la declaración y exportar Word y PDF. Consultar el historial y cambiar el nombre de una revisión.
-6. Cargar el ejemplo marítimo y comprobar los campos y la salida correspondiente. Crear una segunda cuenta y verificar que no tiene acceso a las declaraciones de la primera.
-7. Preguntar al Copilot «¿Cómo cambio el nombre de una versión?» y «¿Eso crea otra versión?». Observar el contexto conversacional. Mostrar el workflow publicado y el indicador `n8n + Ollama`.
-
-El motor de reglas, no la IA, decide el bloqueo documental implementado. Copilot explica y consulta información, no modifica por sí mismo la captura.
-
-Evidencias del sistema: [Login](evidencias/v41_login.png) · [Registro](evidencias/v41_register.png) · [Validación visual](evidencias/v43_validacion.png) · [Guion de entrega](docs/GUIA_ENTREGA.md).
-
-## 7. Diagnóstico y solución de problemas
-
-Desde la carpeta del proyecto:
-
-```powershell
-.\diagnostico.bat
-.\diagnostico.bat --probe-webhook
-```
-
-El primero revisa los componentes sin realizar inferencia por el webhook; el segundo prueba la integración real. El modo básico no requiere que Ollama o n8n estén activos.
-
-| Problema | Solución |
-|---|---|
-| `git` o `py` no reconocido | Instalar la herramienta correspondiente y abrir otra terminal. Si no se utiliza Git, descargar el ZIP. |
-| El instalador exige Python 3.13 | Instalar 3.13.x. No usar 3.15 para este proyecto. |
-| `.venv` usa otra versión | Detener la aplicación, mover el entorno virtual fuera del repositorio y ejecutar otra vez `instalar.bat`. Ver procedimiento abajo. |
-| `lxml` no se instala | Comprobar Python 3.13 de 64 bits y acceso a paquetes binarios. No cambiar las versiones fijadas como primera solución. |
-| No se genera PDF | Instalar LibreOffice; comprobar el diagnóstico. Word de escritorio en Windows es una alternativa. |
-| Puerto 8000 ocupado | Cerrar el servidor DGD-FLOW anterior con Ctrl+C. |
-| API Ollama no disponible | Abrir Ollama o ejecutar `ollama serve`; verificar `/api/tags`. |
-| Faltan modelos | Ejecutar `preparar_modelos.bat` con Ollama activo. |
-| `npx` no reconocido | Instalar Node.js 22 LTS y abrir una nueva terminal. |
-| n8n no está listo | Iniciar `iniciar_n8n.ps1` y verificar el editor en el puerto 5678. |
-| Webhook 404 o no confirmado | Importar/guardar/publicar workflow; usar `/webhook/dgd-copilot`, no `/webhook-test/`. |
-| Webhook 500 o error de conexión | Verificar Ollama y la URL del HTTP Request; comprobar la disponibilidad de los modelos. |
-| n8n informa que la sesión anterior falló | Si el editor y el webhook funcionan, continuar. Cerrar con Ctrl+C la próxima vez. |
-| Copilot muestra Ollama directo | Revisar el webhook; una vez corregido, reiniciar DGD-FLOW con el lanzador completo. |
-| Copilot muestra ayuda local | Comprobar si se ejecutó `iniciar.bat`; usar el modo completo y comprobar Ollama. |
-| Inferencia lenta o insuficiente memoria | Probar una consulta corta o un modelo más pequeño con el arranque manual. |
-| No aparecen ejecuciones en n8n | El guardado está deshabilitado por privacidad; comprobar webhook e indicador de ruta. |
-
-### Reparar únicamente el entorno Python
-
-Si `.venv` existe pero no usa Python 3.13, detener la aplicación y ejecutar desde la raíz:
-
-```powershell
-Move-Item .venv (Join-Path (Split-Path -Parent (Get-Location).Path) ("venv_dgd_backup_" + (Get-Date -Format 'yyyyMMdd_HHmmss')))
-.\instalar.bat
-.\.venv\Scripts\python.exe --version
-```
-
-No borrar `data.sqlite3`. Si PyCharm muestra otro intérprete, seleccionar manualmente `.venv\Scripts\python.exe` como entorno existente. El IDE es opcional; los archivos BAT utilizan el entorno propio del proyecto.
-
-### Comprobar los servicios individualmente
-
-```powershell
-Invoke-RestMethod http://127.0.0.1:11434/api/tags
-Invoke-RestMethod http://127.0.0.1:5678/healthz
-Test-NetConnection 127.0.0.1 -Port 8000
-```
-
-El puerto 8000 solo debe estar ocupado cuando la aplicación esté en ejecución. El diagnóstico del webhook es más completo que comprobar únicamente que el puerto de n8n está abierto.
-
-## 8. Linux y macOS
+## 6. Linux y macOS
 
 La instalación Windows mediante BAT es la ruta principal. El backend y las pruebas con exportación real se han comprobado también en Ubuntu mediante GitHub Actions. macOS y el arranque completo con IA en Linux/macOS no han sido verificados de extremo a extremo.
 
@@ -363,7 +294,7 @@ python launcher.py --basic
 
 En macOS debe estar disponible `soffice` en PATH para la conversión PDF. Para el modo IA, instalar Ollama y Node.js 22, descargar los modelos y arrancar n8n 2.50.9 siguiendo el mismo flujo de importación y publicación. El lanzador `python launcher.py` intenta iniciar los servicios locales; consultar el diagnóstico `python launcher.py --diagnose --probe-webhook`. Esta configuración supone n8n nativo, no Docker; un contenedor requeriría adaptar la conexión con Ollama.
 
-## 9. Arquitectura y configuración avanzada
+## 7. Arquitectura y configuración avanzada
 
 ```mermaid
 flowchart LR
@@ -379,11 +310,11 @@ flowchart LR
     C -->|Embeddings| O
 ```
 
-El agente y las herramientas se implementan en Python. n8n actúa como pasarela de automatización mediante Webhook y HTTP Request, no como nodo AI Agent. RAG recupera tres fragmentos del corpus Markdown y combina similitud coseno (70 %) y recuperación léxica (30 %), con alternativa léxica cuando no hay embeddings. Las herramientas son de solo lectura y la generación no sustituye la validación documental.
+El agente y las herramientas se implementan en Python. n8n actúa como puentede automatización mediante Webhook y HTTP Request, RAG recupera tres fragmentos del corpus Markdown y combina similitud coseno (70 %) y recuperación léxica (30 %), con alternativa léxica cuando no hay embeddings. Las herramientas son de solo lectura y la generación no sustituye la validación documental.
 
 ### Variables de entorno (opcional)
 
-No es necesario crear un `.env` para ejecutar el sistema: el código lee variables del proceso y no carga automáticamente archivos `.env`. Los siguientes son valores de ejemplo sin secretos para el lanzamiento manual desde PowerShell:
+No es necesario crear un `.env` para ejecutar el sistema: el código lee variables del proceso y no carga automáticamente archivos `.env`. 
 
 | Variable | Valor de referencia |
 |---|---|
@@ -479,10 +410,8 @@ Recursos del repositorio:
 - [Guía de IA](docs/GUIA_IA.md) y [guion de entrega](docs/GUIA_ENTREGA.md). Los conteos de versiones anteriores en estas guías son históricos; la referencia actual de CI es de 51 pruebas.
 - [Informe consolidado anterior v0.5.0](docs/final/DGD_FLOW_Informe_v50.pdf) y [cambios v0.5.1](docs/CAMBIOS_V51.md). El informe final de entrega se distribuye por separado hasta que el equipo lo incorpore al repositorio.
 
-El repositorio puede ser privado siempre que se otorgue acceso al docente. La versión de entrega se identificará mediante el tag `v1.0.0` una vez publicado y verificado. Para obtener el hash del commit de la etiqueta, después de crearla:
 
 ```powershell
 git rev-parse 'v1.0.0^{commit}'
 ```
 
-El hash de la entrega debe registrarse fuera del propio commit que identifica; cualquier cambio posterior al README o a los documentos crea un hash diferente. El commit mencionado en la sección 10 corresponde a la ejecución comprobada de CI, no necesariamente al commit final de entrega.
