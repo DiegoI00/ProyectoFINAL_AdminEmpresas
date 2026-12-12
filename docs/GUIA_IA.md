@@ -41,12 +41,7 @@ $env:DGD_N8N_WEBHOOK = 'http://127.0.0.1:5678/webhook/dgd-copilot'
 ```
 La etiqueta debe indicar `n8n + Ollama`. Si indica `Ollama directo`, el webhook falló y se usó el modelo directamente: comprueba URL, publicación del workflow, Ollama y el nodo HTTP Request. No presentes n8n como probado si la etiqueta no lo confirma. El modo alternativo directo no necesita n8n. La configuración propuesta es n8n nativo en Windows; si usas Docker la dirección de Ollama debe adaptarse y verificarse por separado.
 
-## 4. Prueba de exposición
-- En una captura de prueba de baterías, pulsa Validar datos y abre Copilot. Activa Compartir controles de la captura. Pregunta «¿Qué errores quedan en mi captura?». Compara los códigos reales con Control documental. Abre Fuentes recuperadas y herramientas. El asistente solo explica, no corrige datos técnicos.
-- Corrige un dato del caso ficticio según el guion de la versión anterior. Pregunta de nuevo y compara el número de errores; los extractos del manual pueden mencionar códigos que no son errores actuales. Muestra que la descarga permanece controlada por el motor y requiere guardar.
-- Pregunta «¿Cómo cambio el nombre de una versión?» y luego «¿Y eso crea una nueva versión?». Comprueba memoria y fuente.
+}
 - Pregunta «¿Qué información de referencia tiene el catálogo para UN3164?». Muestra `consultar_catalogo`. No afirmes que determina exenciones ni que clasifica un artículo real.
 - Muestra la ruta `n8n + Ollama` y el workflow publicado. Cierra Copilot, guarda y exporta una declaración de demostración. Si falla Ollama, el sistema sigue disponible, pero explica que el modo local es no generativo.
 
-## 5. Video (máximo 5 min)
-0:00–0:30 problema y modelo SaaS (Vania); 0:30–1:00 login y captura (Diego); 1:00–2:10 errores, Copilot, RAG, fuentes y herramientas (Diego); 2:10–3:00 corrección, guardado, historial y exportación aérea (Ximena); 3:00–3:40 marítimo y Word/PDF (Ximena); 3:40–4:25 workflow n8n, arquitectura híbrida y límites (Diego); 4:25–4:50 conclusiones (Vania). Reparto propuesto; adaptar a participantes reales. Captura evidencia de Ollama y n8n funcionando en tu equipo.
