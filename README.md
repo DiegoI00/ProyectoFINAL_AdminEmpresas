@@ -8,7 +8,7 @@ DGD-FLOW centraliza la captura de declaraciones aéreas y marítimas, identifica
 
 **Equipo:** Campos Archundia Vania Aline · Ximena López Monroy · Martínez Santana Diego Maximiliano.
 
-[Repositorio](https://github.com/DiegoI00/ProyectoFINAL_AdminEmpresas) · [Pruebas automáticas](https://github.com/DiegoI00/ProyectoFINAL_AdminEmpresas/actions) · [Guía de IA](docs/GUIA_IA.md) · [Diagramas UML](docs/UML.md)
+[Repositorio](https://github.com/DiegoI00/ProyectoFINAL_AdminEmpresas) · [Pruebas automáticas](https://github.com/DiegoI00/ProyectoFINAL_AdminEmpresas/actions) · [Guía de IA](docs/GUIA_IA.md) 
 
 
 ## Índice
