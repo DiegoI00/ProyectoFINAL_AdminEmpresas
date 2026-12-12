@@ -91,7 +91,7 @@ classDiagram
 ```
 `PDFService` encapsula la conversión; Handler utiliza también las funciones exportadoras directamente. Copilot, RAG y reglas son módulos funcionales, no clases ficticias.
 
-## 4. Actividades: captura y exportación
+## 3. Actividades: captura y exportación
 ```mermaid
 flowchart TD
  A((Inicio)) --> B[Registrar / iniciar sesión]
@@ -112,7 +112,7 @@ flowchart TD
  J --> N((Fin))
  M --> N
 ```
-## 5. Despliegue local
+## 4. Despliegue local
 ```mermaid
 flowchart TB
  subgraph PC[Equipo local Windows / Linux]
@@ -126,18 +126,4 @@ flowchart TB
  C -. chat directo alternativo .-> O
  end
  G[GitHub: código y Actions] -. instalación / CI .-> PC
-```
-## Cronograma propuesto (no registro histórico de horas)
-```mermaid
-gantt
- title Orden de trabajo relativo al inicio
- dateFormat YYYY-MM-DD
- axisFormat %d
- section Desarrollo
- Análisis y diseño :a, 2026-12-01, 1d
- MVP y exportación :b, after a, 2d
- section Integración
- IA, autenticación y UX :c, after b, 2d
- Reproducibilidad y pruebas :d, after c, 1d
- Cierre y video :e, after d, 1d
 ```
